@@ -16,10 +16,12 @@ node_modules/
 dist/
 build/
 .next/
+out/
 .nuxt/
 .vite/
 .cache/
 coverage/
+*.tsbuildinfo
 
 # Logs
 *.log
@@ -32,6 +34,10 @@ pnpm-debug.log*
 .env
 .env.*
 !.env.example
+.vercel/
+
+# Legacy static export kept locally as a backup
+index.html
 
 # Temporary files
 tmp/
